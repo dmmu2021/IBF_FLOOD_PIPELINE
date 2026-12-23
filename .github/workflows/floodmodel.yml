@@ -9,7 +9,7 @@ on:
           - ZMB-release
 jobs:
   run-flood-model:
-    runs-on: ubuntu-20.04
+    runs-on: ubuntu-22.04
     env:
       running-directory: ./pipeline
 
